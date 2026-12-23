@@ -20,3 +20,4 @@
 </p>
 
 [Модель шаттла Discovery с телескопом «Хаббл»](./SHUTTLE.craft) · KSP 1.12.5
+Демонстрация полета: https://drive.google.com/drive/folders/1bf9dIlkvScoOV7X5GoWaILsCkCWMDL7h?dmr=1&ec=wgc-drive-hero-goto
