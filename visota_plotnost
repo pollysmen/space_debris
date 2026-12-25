@@ -1,0 +1,7 @@
+from math import exp
+
+h = float(input("Высота в метрах: "))
+
+rho = 1.225 * exp(-h / 5462) if h < 70000 else 0
+
+print(rho)
